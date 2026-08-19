@@ -1,2 +1,2 @@
 # transicao
-- um balão que ao clicar no botaõ voa em sua tela :) - Julia Asprino
+- um balão que ao clicar no boao voa em sua tela e duas cartas para virar e desviar :) - Julia Asprino
